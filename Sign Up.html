@@ -61,9 +61,11 @@
         </div>
     </nav>
     <br><br><br>
-    <div  class="container" style="width:465px;">
+    <div  class="container" style="width:100%;max-width:465px;">
         <h2 ><center>SIGN UP</center></h2>
-        <form name="frmreg" action="#" class="was-validated">
+        <div class="alert alert-info mt-3 mb-4" role="note"><strong>Recruiter demo</strong><p class="mb-2">Explore the original tourism prototype without signing in. No real account or password is needed.</p><a class="btn btn-primary btn-block" href="index.html">Explore as guest</a></div>
+        <p class="small text-muted">The account form below is a static interface preview only. Do not enter personal information.</p>
+        <form name="frmreg" action="#" onsubmit="return false;" class="was-validated">
            <table><tr>
             <td>
             <div class="form-group">
@@ -110,7 +112,7 @@
                 <div class="invalid-feedback">Please Fill Out This Field</div>
             </div>
             
-            <button type="submit" class="btn btn-primary" style="float: right;">SIGN-UP</button>
+            <button type="button" class="btn btn-secondary" style="float: right;" disabled aria-disabled="true">SIGN-UP (preview)</button>
         </form>
     </div>
 </body>
